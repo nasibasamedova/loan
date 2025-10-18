@@ -1,0 +1,49 @@
+create database loan2;
+go
+use loan2;
+go
+create table dateDimension(
+dayDate date,
+weekNumber int,
+monthNumber int,
+yearNumber int);
+create table CustomerDimension(
+customer_id int primary key,
+customerNumber int,
+customerAdress varchar,
+otherDetails nchar);
+create table DataWarehouseFacts(
+fact_id int primary key,
+customer_id int,
+day_number int,
+geographic_area varchar(25),
+product_code int,
+fact_name nchar(20),
+fact_description int,
+fact_amount int,
+fact_count int,
+other_fact_details varchar);
+create table ProductDimension(
+product_code int primary key,
+product_name varchar,
+product_description int,
+other_product_details varchar);
+create table Customer_Dimension(
+customer_id int primary key,
+customer_name varchar,
+customer_adress nchar,
+other_details varchar);
+create table geographic_dimension(
+geographic_area varchar,
+geographic_area_name varchar,
+region int,
+country nchar,
+other_region_details nchar); 
+
+Nasiba samedova
+
+
+
+
+
+
